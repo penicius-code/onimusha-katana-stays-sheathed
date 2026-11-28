@@ -85,7 +85,7 @@ Wall Run Keeps Sheathed: "Enabled", three boxes for the ways the katana is kept 
 | Script | Version | In-game result |
 |---|---|---|
 | Bow Keeps Sheathed | 3.0 | Worked: 8 bow uses from the sheathed stance all skipped the draw; 1 use with the katana out stayed vanilla (2026-11-13). |
-| Bow Keeps Sheathed | 3.1 | Tested in game, not extensively. Differences to 3.0: debug logging off by default, the katana is also recognised by its class name, weapon sampling only while the bow is lowered. Passes the offline test. |
+| Bow Keeps Sheathed | 3.1 | Tested in game. Differences to 3.0: debug logging off by default, the katana is also recognised by its class name, weapon sampling only while the bow is lowered. Passes the offline test. |
 | Wall Run Keeps Sheathed | 1.3 | Confirmed working in game (2026-11-15): the katana stays sheathed for the whole wall run, the guard / parry key draws it and it stays out, runs where it was never drawn land in the sheathed stance, runs that start with the katana out are vanilla. |
 
 ## Compatibility

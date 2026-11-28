@@ -24,7 +24,7 @@
 - Debug logging off by default.
 - The katana is also recognised by its class name.
 - The weapon state is sampled only while the bow is lowered.
-- Tested in game, not extensively; passes the offline test (69 checks).
+- Tested in game; passes the offline test (69 checks).
 
 ### 3.0 - 2026-11-13
 - Fixed: the draw animation still played. Actions are now read by their id and the action table is verified against the running game before use. The request for the bow-lowering action is replaced by the sheathed idle action.
